@@ -1,38 +1,104 @@
 # Solvor Labs
 
-**Explore. Solve. Build.**
+<!-- This repo holds the organisation profile shown on github.com/solvorlabs (profile/README.md). Keep this file in sync with it. -->
 
-Value-driven consumer products and reliable software services that deliver measurable results.
+**Innovate. Implement. Impact.**
+
+Value-driven consumer products, deep-tech research and reliable software services, built by one team in Delhi.
+
+[![Website](https://img.shields.io/badge/solvor.co.in-000000?style=flat&logo=googlechrome&logoColor=white)](https://solvor.co.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/solvorlabs)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/solvorlabs)
+[![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/solvorlabs)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@solvorlabs)
+[![Email](https://img.shields.io/badge/contactus.solvor%40gmail.com-555555?style=flat&logo=gmail&logoColor=white)](mailto:contactus.solvor@gmail.com)
 
 > "If you're going to try, go all the way. Otherwise, don't even start."  
-> *~ Charles Bukowski*
+> *\~ Charles Bukowski*
 
 ---
 
-## 🚀 Featured Products
+## What we do
 
-### [CompeteHub](https://competehub.in)
-Gamified learning platform that combines short study sessions with competitive mechanics to build daily habits and boost retention. Transform exam prep into an engaging, competitive experience.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://solvor.co.in/products"><img src="profile/assets/solvor-consumer.jpg" alt="Solvor consumer products" width="100%"></a>
+      <br><b>Consumer products</b><br>
+      AI-powered apps we build, launch and run ourselves.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://solvor.co.in/research"><img src="profile/assets/solvor-deeptech.jpg" alt="Solvor deep tech research" width="100%"></a>
+      <br><b>Deep tech research</b><br>
+      Radio spectrum, drones, neurotech, energy and disaster response.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://solvor.co.in/services"><img src="profile/assets/solvor-services.jpg" alt="Solvor software services" width="100%"></a>
+      <br><b>Software services</b><br>
+      Custom software, end to end, for our clients.
+    </td>
+  </tr>
+</table>
 
+---
 
-### [ConvoVault](https://solvor.co.in/showcase/convovault)
-All-in-one AI chat organizer that helps you manage, search, and organize your AI conversations efficiently.
+## 🚀 Products
+
+| Product | What it is | Status |
+|---|---|---|
+| [**CompeteHub**](https://competehub.in) | Exam prep turned into multiplayer battles: live 1v1 and 5v5 quizzes on 15,000+ real JEE, NEET and GATE questions, learning games and ranked leaderboards. | Live · web + Android |
+| [**Eduverse**](https://eduverse.solvor.co.in) | A white-label learning app and coaching ERP: classes, tests, attendance, fees and AI grading of handwritten answers, under the institute's own brand. | Demo available |
+| [**MinisAI**](https://minisai.solvor.co.in) | Type a topic, get a ready-to-post short video: AI character dialogue, voices, captions and visuals, scheduled to Reels, Threads and Shorts. | Live |
+| [**Scion**](https://solvor.co.in/products/scion) | A digital twin of you, from one photo and a few seconds of your voice. Private by design. | Early access |
+
+---
+
+## 🔬 Deep tech research
+
+Most of these are prototypes or simulations today, and we label them honestly.
+
+| Programme | Area | What it is | Status |
+|---|---|---|---|
+| [**Triangulens**](https://solvor.co.in/research/triangulens) | Radio spectrum | GIS platform that locates radio emitters from a single moving receiver | Working prototype |
+| [**CEW-OS**](https://solvor.co.in/research/cew-os) | Radio spectrum | An AI operating system for the electromagnetic spectrum | Concept · in development |
+| [**AEGIS Swarm**](https://solvor.co.in/research/aegis-swarm) | Aerial robotics | Six coordinated drones for disaster search and rescue | Simulation |
+| [**Swarm SLAM**](https://solvor.co.in/research/swarm-slam) | Aerial robotics | Drones that map unknown spaces together, through four AI roles | Proof of concept |
+| [**CycloProp**](https://solvor.co.in/research/cycloprop) | Aerial robotics | Cyclorotor propulsion that steers thrust without tilting the aircraft | Design + simulation |
+| [**Scion BCI**](https://solvor.co.in/research/scion-bci) | Neurotechnology | Non-invasive EEG brain–computer interface research | Research |
+| [**Vusio**](https://solvor.co.in/research/vusio) | Energy | AI virtual power plant turning data-centre batteries into grid reserve | Simulation |
+| [**Sangrakshan**](https://solvor.co.in/research/sangrakshan) | Disaster response | XR training for CBRN disaster response, built for NDRF | In development |
+
+---
+
+## 💼 Software services
+
+We don't just sell software. We build yours, with the same team that ships our own products.
+
+- **AI Agents & Automation** - assistants and workflows that take real work off your team
+- **E-commerce Solutions** - storefronts, catalogues and order operations
+- **CRM & ERP Systems** - software shaped around how your business runs
+- **Blockchain & AI Solutions** - bespoke systems built from the ground up
+- **Mobile Applications** - Android and iOS, from MVP to the Play Store
+- **Prediction Models** - models tailored to your data and questions
+- **Cloud Solutions** - deployments, pipelines and infrastructure that stay up
+
+See client projects and earlier builds on [solvor.co.in/work](https://solvor.co.in/work), or [start a project](https://solvor.co.in/contact).
+
+---
+
+## 🧪 More builds
+
+### [ConvoVault](https://solvor.co.in/work/convovault)
+A Chrome extension that syncs and organises your ChatGPT, Claude and Perplexity conversations in one place.
+
+<!-- Hidden while their sites are down (ono99.solvor.co.in returned 523, oddit.solvor.co.in did not respond, 2026-11-26). Uncomment when they're back.
 
 ### [ONO99](https://ono99.solvor.co.in)
 Real-time multiplayer card game where strategy meets speed. Play cards, manage the total, and don't let it hit 99!
 
 ### [Oddit](https://oddit.solvor.co.in)
 Prediction markets platform where you can trade on the outcomes of real-world events. Create markets, place bets, and see what the crowd thinks!
-
----
-
-## 💼 Services
-
-- **AI Agents** - Intelligent automation solutions
-- **E-commerce Solutions** - Scalable online stores
-- **CRM & ERP Systems** - Business management platforms
-- **Mobile Applications** - iOS and Android apps
-- **Cloud Solutions** - Scalable infrastructure
+-->
 
 ---
 
@@ -55,7 +121,7 @@ We believe in open-source where it matters. Check out our repositories and feel 
 
 <div align="center">
 
-**© 2025 Solvor Labs. All rights reserved.**
+**© 2026 Solvor Labs. All rights reserved.**
 
 [Privacy Policy](https://solvor.co.in/privacy-policy) • [Terms of Service](https://solvor.co.in/terms-of-service)
 
